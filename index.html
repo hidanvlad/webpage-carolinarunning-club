@@ -51,6 +51,8 @@
           <a href="#about">About</a>
           <a href="#upcoming">Next up</a>
           <a href="#runs">Runs</a>
+          <a href="#routes">Routes</a>
+          <a href="#community-live">Live board</a>
           <a href="#gallery">Gallery</a>
           <a href="#faq">FAQ</a>
           <a class="nav-cta" href="#join">Join us</a>
@@ -89,8 +91,8 @@
             binevenite.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#next-run"
-              >Join the next run</a
+            <a class="button button-primary" href="#rsvp"
+              >RSVP for the next run</a
             >
             <a
               class="button button-secondary"
@@ -228,6 +230,54 @@
                 >Open Framm's map</a
               >
             </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section route-showcase" id="routes" aria-labelledby="routes-title">
+        <div class="section-heading centered">
+          <p class="eyebrow">Interactive routes / Hărți</p>
+          <h2 id="routes-title">See the 3 km and 6 km Cetate loops before you arrive.</h2>
+          <p>Preview the route visually, then open the live map for turn-by-turn context around Șanțurile Cetății.</p>
+        </div>
+        <div class="route-map-card">
+          <div class="route-map" role="img" aria-label="Stylized map of one and two loops through Șanțurile Cetății">
+            <svg viewBox="0 0 760 430" aria-hidden="true" focusable="false">
+              <path class="map-moat" d="M116 238 C126 108 300 58 456 84 C626 112 696 218 635 318 C571 422 372 404 235 362 C142 333 101 292 116 238Z"/>
+              <path class="map-route map-route-short" d="M165 244 C176 146 315 104 451 124 C574 142 634 222 589 298 C538 381 376 365 259 331 C191 311 157 281 165 244Z"/>
+              <path class="map-route map-route-long" d="M103 240 C118 94 309 37 472 66 C662 100 730 222 658 335 C586 449 360 430 214 383 C113 350 82 297 103 240Z"/>
+              <circle class="map-pin" cx="154" cy="245" r="12"/>
+              <circle class="map-coffee" cx="586" cy="298" r="10"/>
+            </svg>
+            <span class="map-label start">Start: Obelisc / Framm's</span>
+            <span class="map-label coffee">Coffee regroup</span>
+          </div>
+          <div class="route-options">
+            <article><strong>3 km</strong><span>1 relaxed loop through the moat.</span></article>
+            <article><strong>6 km</strong><span>2 loops, same social pace.</span></article>
+            <a class="button button-secondary" href="https://www.google.com/maps/search/?api=1&query=%C8%98an%C8%9Burile%20Cet%C4%83%C8%9Bii%20Alba%20Iulia" target="_blank" rel="noreferrer">Open interactive map</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section live-board" id="community-live" aria-labelledby="live-title">
+        <div class="section-heading centered">
+          <p class="eyebrow">Live board</p>
+          <h2 id="live-title">Weather, RSVP and Strava-style community energy.</h2>
+          <p>Live weather uses Open-Meteo for Alba Iulia. The leaderboard is a ready-to-connect Strava module with friendly demo data until club API access is configured.</p>
+        </div>
+        <div class="live-grid">
+          <article class="weather-widget" aria-live="polite">
+            <p class="card-kicker">Wednesday 20:00 weather</p>
+            <div class="weather-main"><strong data-weather-temp>--°C</strong><span data-weather-summary>Loading forecast…</span></div>
+            <dl><div><dt>Rain chance</dt><dd data-weather-rain>--%</dd></div><div><dt>Wind</dt><dd data-weather-wind>-- km/h</dd></div></dl>
+            <p class="widget-note" data-weather-updated>Forecast updates when the page loads.</p>
+          </article>
+          <article class="strava-widget">
+            <p class="card-kicker">Club movement</p>
+            <div class="strava-total"><strong data-strava-total>128 km</strong><span>run this week</span></div>
+            <ol class="leaderboard" data-strava-leaderboard></ol>
+            <a class="instagram-link" href="https://www.strava.com/clubs" target="_blank" rel="noreferrer">Connect Strava club</a>
           </article>
         </div>
       </section>
@@ -639,12 +689,13 @@
           </div>
           <form
             class="signup-form"
-            name="run-updates"
+            id="rsvp"
+            name="run-rsvp"
             method="post"
             data-netlify="true"
             netlify-honeypot="bot-field"
           >
-            <input type="hidden" name="form-name" value="run-updates" />
+            <input type="hidden" name="form-name" value="run-rsvp" />
             <p class="hidden-field">
               <label>Do not fill this out: <input name="bot-field" /></label>
             </p>
@@ -657,6 +708,14 @@
                 autocomplete="name"
                 required
               />
+            </label>
+            <label>
+              <span>Next run RSVP / Confirmare prezență</span>
+              <select name="rsvp" required>
+                <option value="yes">Yes, count me in</option>
+                <option value="maybe">Maybe — send me updates</option>
+                <option value="updates">Updates only</option>
+              </select>
             </label>
             <label>
               <span>Email</span>
@@ -678,7 +737,7 @@
               </select>
             </label>
             <button class="button button-primary" type="submit">
-              Get run updates
+              Send RSVP
             </button>
             <a
               class="instagram-link"
