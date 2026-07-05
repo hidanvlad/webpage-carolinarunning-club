@@ -215,3 +215,81 @@ loadRuns().then((runs) => {
 
   setupRunRotator(runs);
 });
+
+const nextWednesdayAtEight = (now = new Date()) => {
+  const target = new Date(now);
+  target.setHours(20, 0, 0, 0);
+  const daysUntil = (3 - now.getDay() + 7) % 7;
+  target.setDate(now.getDate() + (daysUntil === 0 && target < now ? 7 : daysUntil));
+  return target;
+};
+
+const weatherCodeSummary = (code) => {
+  if ([0, 1].includes(code)) return "Clear or mostly clear";
+  if ([2, 3].includes(code)) return "Cloudy but runnable";
+  if ([45, 48].includes(code)) return "Fog possible";
+  if ([51, 53, 55, 61, 63, 65, 80, 81, 82].includes(code)) return "Rain possible — check Instagram";
+  if ([95, 96, 99].includes(code)) return "Storm risk — check Instagram";
+  return "Forecast available";
+};
+
+const renderWeather = async () => {
+  const temp = document.querySelector("[data-weather-temp]");
+  const summary = document.querySelector("[data-weather-summary]");
+  const rain = document.querySelector("[data-weather-rain]");
+  const wind = document.querySelector("[data-weather-wind]");
+  const updated = document.querySelector("[data-weather-updated]");
+  if (!temp || !summary || !rain || !wind || !updated) return;
+
+  const target = nextWednesdayAtEight();
+  const bucharestParts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Bucharest",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(target).reduce((parts, part) => ({ ...parts, [part.type]: part.value }), {});
+  const startDate = `${bucharestParts.year}-${bucharestParts.month}-${bucharestParts.day}`;
+  const targetHour = `${startDate}T20:00`;
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=46.0667&longitude=23.5833&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m&timezone=Europe%2FBucharest&start_date=${startDate}&end_date=${startDate}`;
+
+  try {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error("Weather request failed");
+    const data = await response.json();
+    const index = data.hourly.time.findIndex((time) => time === targetHour);
+    const safeIndex = index >= 0 ? index : 0;
+    temp.textContent = `${Math.round(data.hourly.temperature_2m[safeIndex])}°C`;
+    summary.textContent = weatherCodeSummary(data.hourly.weather_code[safeIndex]);
+    rain.textContent = `${data.hourly.precipitation_probability[safeIndex] ?? 0}%`;
+    wind.textContent = `${Math.round(data.hourly.wind_speed_10m[safeIndex] ?? 0)} km/h`;
+    updated.textContent = `Forecast for ${formatDateTime(target)} in Alba Iulia.`;
+  } catch (_error) {
+    temp.textContent = "Check IG";
+    summary.textContent = "Weather unavailable right now";
+    rain.textContent = "--%";
+    wind.textContent = "-- km/h";
+    updated.textContent = "Could not load Open-Meteo; Instagram remains the fallback for weather calls.";
+  }
+};
+
+const renderStravaPreview = () => {
+  const leaderboard = document.querySelector("[data-strava-leaderboard]");
+  const total = document.querySelector("[data-strava-total]");
+  if (!leaderboard || !total) return;
+  const activities = [
+    { name: "Ana", km: 34 },
+    { name: "Mihai", km: 28 },
+    { name: "CRC Social Crew", km: 24 },
+  ];
+  total.textContent = `${activities.reduce((sum, activity) => sum + activity.km, 0)} km`;
+  leaderboard.replaceChildren(
+    ...activities.map((activity, index) => {
+      const item = document.createElement("li");
+      item.innerHTML = `<strong>${index + 1}. ${activity.name}</strong><span>${activity.km} km</span>`;
+      return item;
+    }),
+  );
+};
+
+renderWeather();
+renderStravaPreview();
