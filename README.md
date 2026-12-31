@@ -4,21 +4,26 @@ A polished, responsive landing page for Carolina Running Club — a welcoming so
 
 ## What is included
 
-- Full-screen brand hero with primary join and Instagram calls to action
-- Next-run preview with beginner-friendly details
-- About, values, and “how it works” sections
-- Real Alba Iulia schedule for Saturday 9:00 at Obelisc and Wednesday 20:00 at Framm's Coffee
-- Community gallery cards wired for real club photos from `assets/photos`
-- Testimonials / member quote placeholders
-- FAQ for first-time runners
-- Netlify-ready email update form and Instagram link
-- Social preview SVG asset
-- Mobile navigation and responsive layouts
-- Dynamic upcoming-runs section powered by `data/runs.json`
-- Run detail pages for Saturday and Wednesday meetups
-- Calendar links for Google Calendar and Apple/ICS
-- Optional C# / ASP.NET Core local preview server for Visual Studio users
-- Visible Alba Iulia schedule strip at the top of the homepage
+- Homepage: next run with countdown and live forecast, RSVP form, winter/summer schedule, interactive moat route, first-time guide, photos, latest runs, FAQ
+- Pages for the Saturday and Wednesday runs, and past runs (`archive.html`)
+- Romanian by default with an RO/EN switch. Romanian text lives in the HTML, English in `EN` in `script.js`
+
+## Changing the schedule
+
+Edit `data/runs.json`:
+
+- `winter` / `summer`: start time per season, or `null` for no run
+- `summerStart` / `summerEnd`: `"auto"` follows the clock change (last Sunday of March and October); or set `"MM-DD"`
+- `exceptions`: one-off changes, for example
+  `{ "date": "2027-01-09", "run": "sambata", "place": "Stadion Cetate", "mapUrl": "https://...", "placeConfirmed": true }`
+  or `{ "date": "2027-01-02", "run": "sambata", "cancelled": true }`
+
+If the regular times change, also update the texts on the run pages in `runs/`.
+
+## Photos
+
+Originals are in `assets/photos/`. The site loads only the optimised WebP files in `assets/img/`.
+Route geometry is from OpenStreetMap (ODbL); keep the credit under the map.
 
 ## Local preview
 
@@ -38,8 +43,6 @@ dotnet run --project CarolinaRunningClub.Web.csproj
 
 Then open <http://localhost:5173>.
 
-If the browser still shows old text like “Carolina miles” or “Saturday Social Miles,” stop the running app, press `Ctrl+Shift+R` in the browser, and confirm your local `index.html` contains “Alba Iulia schedule is live.” The stylesheet and script URLs include a version string to help browsers load the newest files.
-
 In Visual Studio:
 
 1. Open the project folder.
@@ -58,8 +61,9 @@ Then open <http://localhost:4173>.
 ## Current club details
 
 - Location: Alba Iulia, Romania
-- Saturday run: 9:00 meetup at Obelisc Alba Iulia
-- Wednesday run: 20:00 meetup at Framm's Coffee
+- Winter: Saturday 10:00
+- Summer: Saturday 9:00 and Wednesday 20:00 (Framm's Coffee)
+- Default meetup: Obelisc, confirmed weekly on Instagram
 - Route: 1 or 2 loops of Șanțurile Cetății / Cetatea Alba Carolina
 - Distance: about 3 km or 6 km
 - Pace: all paces welcome
