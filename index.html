@@ -1,782 +1,95 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Carolina Running Club is a welcoming social running club in Alba Iulia, Romania. Join all-pace runs every Saturday morning and Wednesday evening around the Cetatea Alba Carolina moat."
-    />
-    <meta name="theme-color" content="#0a0909" />
-    <meta property="og:title" content="Carolina Running Club" />
-    <meta
-      property="og:description"
-      content="Run Alba Iulia. Stay for the community. All-pace runs, Cetate loops, coffee at Framm's, and updates on Instagram."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="./assets/social-preview.svg" />
-    <title>
-      Carolina Running Club Alba Iulia | Run Alba Iulia. Stay for the community.
-    </title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=dynamic-runs-2026-06-03" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header" data-header>
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="#top" aria-label="Carolina Running Club home">
-          <span class="brand-mark">crc</span>
-          <span class="brand-text">Carolina Running Club · Alba Iulia</span>
-        </a>
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="primary-menu"
-          data-nav-toggle
-        >
-          <span class="sr-only">Toggle menu</span>
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <div class="nav-menu" id="primary-menu" data-nav-menu>
-          <a href="#about">About</a>
-          <a href="#upcoming">Next up</a>
-          <a href="#runs">Runs</a>
-          <a href="#routes">Routes</a>
-          <a href="#community-live">Live board</a>
-          <a href="#gallery">Gallery</a>
-          <a href="#faq">FAQ</a>
-          <a class="nav-cta" href="#join">Join us</a>
-        </div>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="update-strip" aria-label="Current running schedule">
-        <div>
-          <strong>Alba Iulia schedule is live:</strong>
-          <span
-            >Saturday 9:00 at Obelisc · Wednesday 20:00 at Framm's Coffee · 3 km
-            or 6 km Cetate loops / 1 sau 2 ture prin Șanțurile Cetății</span
-          >
-        </div>
-        <a href="#upcoming">See next run</a>
-      </section>
-
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <div class="hero-content">
-          <p class="eyebrow">All paces. All people. Alba Iulia loops.</p>
-          <h1 id="hero-title"><span>carolina</span> Running Club</h1>
-          <p class="location-pill">
-            Alba Iulia, Romania · Obelisc + Framm's Coffee
-          </p>
-          <p class="hero-lede">
-            Run Alba Iulia. Stay for the community. We meet at Obelisc and
-            Framm's Coffee for relaxed Cetate loops, post-run coffee, and a
-            welcoming group for every pace.
-          </p>
-          <p class="ro-copy">
-            Alergăm împreună în Alba Iulia: sâmbătă dimineața de la Obelisc și
-            miercuri seara de la Framm's Coffee. Toate ritmurile sunt
-            binevenite.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#rsvp"
-              >RSVP for the next run</a
-            >
-            <a
-              class="button button-secondary"
-              href="https://www.instagram.com/carolina.running.club/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Follow on Instagram
-            </a>
-          </div>
-          <dl class="hero-stats" aria-label="Club highlights">
-            <div>
-              <dt>3–6 km</dt>
-              <dd>1 or 2 Cetate loops</dd>
-            </div>
-            <div>
-              <dt>0 ego</dt>
-              <dd>every pace welcome</dd>
-            </div>
-            <div>
-              <dt>2x/week</dt>
-              <dd>Wed + Sat runs</dd>
-            </div>
-          </dl>
-        </div>
-        <aside
-          class="hero-card"
-          aria-label="Next run preview"
-          data-next-run-card
-        >
-          <p class="card-kicker">Next up / Următoarea alergare</p>
-          <h2 data-next-title>Saturday Cetate Run</h2>
-          <p class="route" data-next-description>
-            1 or 2 relaxed loops of the Alba Carolina Citadel moat followed by
-            coffee at Framm's.
-          </p>
-          <p class="ro-copy" data-next-description-ro>
-            1 sau 2 ture prin Șanțurile Cetății, apoi cafea la Framm's.
-          </p>
-          <ul>
-            <li><strong>Date:</strong> <span data-next-date>Saturday</span></li>
-            <li><strong>Time:</strong> <span data-next-time>09:00</span></li>
-            <li>
-              <strong>Meet:</strong>
-              <span data-next-meetup>Obelisc Alba Iulia</span>
-            </li>
-            <li>
-              <strong>Distance:</strong>
-              <span data-next-distance>3 km / 6 km</span>
-            </li>
-          </ul>
-          <div class="inline-links">
-            <a href="#upcoming">Details</a>
-            <a
-              data-next-map
-              href="https://www.google.com/maps/search/?api=1&query=Obelisc%20Alba%20Iulia"
-              target="_blank"
-              rel="noreferrer"
-              >Open map</a
-            >
-          </div>
-        </aside>
-      </section>
-
-      <section
-        class="section next-run"
-        id="next-run"
-        aria-labelledby="next-run-title"
-      >
-        <div class="section-heading">
-          <p class="eyebrow">Start here</p>
-          <h2 id="next-run-title">Your first run should feel easy to join.</h2>
-          <p>
-            We make the essentials clear before every meetup: when to arrive,
-            where to park, what distance options exist, and how the post-run
-            hangout works.
-          </p>
-        </div>
-        <div class="event-grid">
-          <article class="event-card featured-event">
-            <div class="event-date">
-              <span>Sat</span>
-              <strong>9:00</strong>
-              <span>AM</span>
-            </div>
-            <div>
-              <p class="card-kicker">Saturday morning</p>
-              <h3>Obelisc → Șanțurile Cetății → Framm's Coffee</h3>
-              <p>
-                Meet at Obelisc Alba Iulia at 9:00, choose 1 or 2 loops of the
-                Cetatea Alba Carolina moat, regroup before and after the run,
-                then head to Framm's for coffee.
-              </p>
-              <p class="ro-copy">
-                Ne vedem la Obelisc Alba Iulia la 9:00. Alegi 1 sau 2 ture, ne
-                regrupăm înainte și după alergare, apoi mergem la cafea.
-              </p>
-              <div class="tag-row" aria-label="Run details">
-                <span>Free</span>
-                <span>All paces</span>
-                <span>3 km or 6 km</span>
-              </div>
-              <div class="inline-links" aria-label="Location links">
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Obelisc%20Alba%20Iulia"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Open Obelisc map</a
-                >
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Framm%27s%20Coffee%20Alba%20Iulia"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Open Framm's map</a
-                >
-              </div>
-            </div>
-          </article>
-          <article class="event-card compact-event">
-            <p class="card-kicker">Wednesday evening</p>
-            <h3>Framm's Coffee meetup at 20:00.</h3>
-            <p>
-              Midweek social run around Șanțurile Cetății with the same 3 km or
-              6 km options, all paces, and time to connect before and after.
-            </p>
-            <p class="ro-copy">
-              Alergare socială de seară: miercuri la 20:00, plecare de la
-              Framm's Coffee, 3 km sau 6 km, toate ritmurile.
-            </p>
-            <div class="inline-links" aria-label="Wednesday location link">
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Framm%27s%20Coffee%20Alba%20Iulia"
-                target="_blank"
-                rel="noreferrer"
-                >Open Framm's map</a
-              >
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section route-showcase" id="routes" aria-labelledby="routes-title">
-        <div class="section-heading centered">
-          <p class="eyebrow">Interactive routes / Hărți</p>
-          <h2 id="routes-title">See the 3 km and 6 km Cetate loops before you arrive.</h2>
-          <p>Preview the route visually, then open the live map for turn-by-turn context around Șanțurile Cetății.</p>
-        </div>
-        <div class="route-map-card">
-          <div class="route-map" role="img" aria-label="Stylized map of one and two loops through Șanțurile Cetății">
-            <svg viewBox="0 0 760 430" aria-hidden="true" focusable="false">
-              <path class="map-moat" d="M116 238 C126 108 300 58 456 84 C626 112 696 218 635 318 C571 422 372 404 235 362 C142 333 101 292 116 238Z"/>
-              <path class="map-route map-route-short" d="M165 244 C176 146 315 104 451 124 C574 142 634 222 589 298 C538 381 376 365 259 331 C191 311 157 281 165 244Z"/>
-              <path class="map-route map-route-long" d="M103 240 C118 94 309 37 472 66 C662 100 730 222 658 335 C586 449 360 430 214 383 C113 350 82 297 103 240Z"/>
-              <circle class="map-pin" cx="154" cy="245" r="12"/>
-              <circle class="map-coffee" cx="586" cy="298" r="10"/>
-            </svg>
-            <span class="map-label start">Start: Obelisc / Framm's</span>
-            <span class="map-label coffee">Coffee regroup</span>
-          </div>
-          <div class="route-options">
-            <article><strong>3 km</strong><span>1 relaxed loop through the moat.</span></article>
-            <article><strong>6 km</strong><span>2 loops, same social pace.</span></article>
-            <a class="button button-secondary" href="https://www.google.com/maps/search/?api=1&query=%C8%98an%C8%9Burile%20Cet%C4%83%C8%9Bii%20Alba%20Iulia" target="_blank" rel="noreferrer">Open interactive map</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section live-board" id="community-live" aria-labelledby="live-title">
-        <div class="section-heading centered">
-          <p class="eyebrow">Live board</p>
-          <h2 id="live-title">Weather, RSVP and Strava-style community energy.</h2>
-          <p>Live weather uses Open-Meteo for Alba Iulia. The leaderboard is a ready-to-connect Strava module with friendly demo data until club API access is configured.</p>
-        </div>
-        <div class="live-grid">
-          <article class="weather-widget" aria-live="polite">
-            <p class="card-kicker">Wednesday 20:00 weather</p>
-            <div class="weather-main"><strong data-weather-temp>--°C</strong><span data-weather-summary>Loading forecast…</span></div>
-            <dl><div><dt>Rain chance</dt><dd data-weather-rain>--%</dd></div><div><dt>Wind</dt><dd data-weather-wind>-- km/h</dd></div></dl>
-            <p class="widget-note" data-weather-updated>Forecast updates when the page loads.</p>
-          </article>
-          <article class="strava-widget">
-            <p class="card-kicker">Club movement</p>
-            <div class="strava-total"><strong data-strava-total>128 km</strong><span>run this week</span></div>
-            <ol class="leaderboard" data-strava-leaderboard></ol>
-            <a class="instagram-link" href="https://www.strava.com/clubs" target="_blank" rel="noreferrer">Connect Strava club</a>
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="section upcoming"
-        id="upcoming"
-        aria-labelledby="upcoming-title"
-      >
-        <div class="section-heading centered">
-          <p class="eyebrow">Upcoming runs / Următoarele alergări</p>
-          <h2 id="upcoming-title">The next meetup updates automatically.</h2>
-          <p>
-            The site reads the recurring run schedule from
-            <code>data/runs.json</code>, calculates the next run, and rotates
-            the weekly cards so the homepage feels alive.
-          </p>
-          <p class="ro-copy">
-            Site-ul calculează automat următoarea alergare și rotește cardurile
-            pentru alergările săptămânale.
-          </p>
-        </div>
-
-        <div class="upcoming-layout">
-          <article class="next-run-panel" aria-live="polite">
-            <p class="card-kicker">Next run</p>
-            <h3 data-next-title>Saturday Cetate Run</h3>
-            <p class="next-date" data-next-date>Saturday</p>
-            <dl class="run-facts">
-              <div>
-                <dt>Time</dt>
-                <dd data-next-time>09:00</dd>
-              </div>
-              <div>
-                <dt>Meet</dt>
-                <dd data-next-meetup>Obelisc Alba Iulia</dd>
-              </div>
-              <div>
-                <dt>Distance</dt>
-                <dd data-next-distance>3 km / 6 km</dd>
-              </div>
-              <div>
-                <dt>Route</dt>
-                <dd data-next-route>Șanțurile Cetății</dd>
-              </div>
-            </dl>
-            <p data-next-description>
-              Meet at Obelisc, choose 1 or 2 loops, regroup before and after,
-              then coffee at Framm's.
-            </p>
-            <p class="ro-copy" data-next-description-ro>
-              Ne vedem la Obelisc, alegem 1 sau 2 ture, ne regrupăm înainte și
-              după alergare, apoi cafea la Framm's.
-            </p>
-            <div class="hero-actions compact-actions">
-              <a
-                class="button button-primary"
-                data-next-detail
-                href="runs/saturday-cetate-run.html"
-                >Run details</a
-              >
-              <a
-                class="button button-secondary"
-                data-next-map
-                href="https://www.google.com/maps/search/?api=1&query=Obelisc%20Alba%20Iulia"
-                target="_blank"
-                rel="noreferrer"
-                >Open map</a
-              >
-            </div>
-            <div class="calendar-links" aria-label="Calendar links">
-              <a data-google-calendar target="_blank" rel="noreferrer" href="#"
-                >Add to Google Calendar</a
-              >
-              <a data-ics-calendar download="carolina-running-club.ics" href="#"
-                >Add to Apple / ICS</a
-              >
-            </div>
-          </article>
-
-          <aside class="run-rotator" aria-labelledby="rotator-title">
-            <div class="rotator-heading">
-              <div>
-                <p class="card-kicker">Shuffle board</p>
-                <h3 id="rotator-title">Recurring run cards</h3>
-              </div>
-              <div class="rotator-controls">
-                <button type="button" data-run-prev aria-label="Previous run">
-                  ‹
-                </button>
-                <button type="button" data-run-next aria-label="Next run">
-                  ›
-                </button>
-              </div>
-            </div>
-            <div class="run-card-track" data-run-track>
-              <article class="mini-run-card is-active">
-                <p>Saturday · 09:00</p>
-                <h4>Saturday Cetate Run</h4>
-                <span>Obelisc Alba Iulia · 3 km / 6 km</span>
-              </article>
-              <article class="mini-run-card">
-                <p>Wednesday · 20:00</p>
-                <h4>Wednesday Evening Run</h4>
-                <span>Framm's Coffee · 3 km / 6 km</span>
-              </article>
-            </div>
-            <p class="rotator-note">
-              Cards rotate every few seconds, and the next-run panel always
-              stays focused on the closest upcoming meetup.
-            </p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section about" id="about" aria-labelledby="about-title">
-        <div class="about-copy">
-          <p class="eyebrow">About the club</p>
-          <h2 id="about-title">A running club for every kind of runner.</h2>
-          <p>
-            Carolina Running Club is built in Alba Iulia for people who want to
-            move, meet new friends, and enjoy the Cetate together. Whether you
-            are chasing a PR, getting back into running, or showing up for your
-            first group run, you belong here.
-          </p>
-        </div>
-        <div class="values-grid">
-          <article>
-            <span>01</span>
-            <h3>All paces welcome</h3>
-            <p>
-              Run, jog, walk-run, or cruise. Nobody needs to prove they are fast
-              to be part of the group.
-            </p>
-            <p class="ro-copy">Alergi în ritmul tău. Important este să vii.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Community first</h3>
-            <p>
-              The post-run smiles, photos, coffee, and conversation are just as
-              important as the kilometers.
-            </p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Consistency over perfection</h3>
-            <p>
-              Show up when you can, build momentum, and let the club help make
-              running feel sustainable.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section process" aria-labelledby="process-title">
-        <div class="section-heading centered">
-          <p class="eyebrow">How it works</p>
-          <h2 id="process-title">Three steps to your first Carolina run.</h2>
-        </div>
-        <div class="process-grid">
-          <article>
-            <div class="icon">↗</div>
-            <h3>Show up</h3>
-            <p>
-              Check Instagram or the website for the latest details, then meet
-              us a few minutes early.
-            </p>
-          </article>
-          <article>
-            <div class="icon">⌁</div>
-            <h3>Choose your pace</h3>
-            <p>
-              Pick a distance and settle into a pace that feels good. The goal
-              is movement, not pressure.
-            </p>
-          </article>
-          <article>
-            <div class="icon">☕</div>
-            <h3>Stay after</h3>
-            <p>
-              Hang out before and after the run for photos, recovery chats, new
-              friendships, and coffee at Framm's.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section runs" id="runs" aria-labelledby="runs-title">
-        <div class="section-heading">
-          <p class="eyebrow">Weekly rhythm</p>
-          <h2 id="runs-title">
-            A schedule that makes it easy to keep showing up.
-          </h2>
-          <p>
-            Our regular rhythm is simple: Saturday morning from Obelisc and
-            Wednesday evening from Framm's Coffee. Latest updates are always on
-            Instagram.
-          </p>
-          <p class="ro-copy">
-            Programul nostru: sâmbătă dimineața de la Obelisc și miercuri seara
-            de la Framm's Coffee. Detaliile actuale sunt pe Instagram.
-          </p>
-        </div>
-        <div class="schedule" role="list" aria-label="Weekly run schedule">
-          <article role="listitem">
-            <p>Saturday · 9:00</p>
-            <h3>Obelisc Alba Iulia</h3>
-            <span
-              >1 or 2 loops / 1 sau 2 ture · 3 km / 6 km · coffee at
-              Framm's</span
-            >
-          </article>
-          <article role="listitem">
-            <p>Wednesday · 20:00</p>
-            <h3>Framm's Coffee</h3>
-            <span
-              >Evening social run / alergare socială · 3 km / 6 km · all
-              paces</span
-            >
-          </article>
-          <article role="listitem">
-            <p>Route</p>
-            <h3>Șanțurile Cetății</h3>
-            <span>Scenic loops around Cetatea Alba Carolina</span>
-          </article>
-          <article role="listitem">
-            <p>Updates</p>
-            <h3>Instagram + WhatsApp</h3>
-            <span
-              >Run details posted on Instagram; DM us there for the private
-              WhatsApp group</span
-            >
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="section gallery"
-        id="gallery"
-        aria-labelledby="gallery-title"
-      >
-        <div class="section-heading centered">
-          <p class="eyebrow">Community gallery</p>
-          <h2 id="gallery-title">
-            The kilometers are better when they become memories.
-          </h2>
-          <p>
-            Real club photos can live in <code>assets/photos</code>. Rename the
-            first four approved images to the suggested filenames and this
-            gallery will use them automatically.
-          </p>
-          <p class="ro-copy">
-            Fotografiile clubului pot fi adăugate în <code>assets/photos</code>.
-            Redenumește primele imagini după numele recomandate pentru a apărea
-            aici.
-          </p>
-        </div>
-        <div class="photo-grid">
-          <article class="photo-card photo-one">
-            <span>Group start</span>
-          </article>
-          <article class="photo-card photo-two tall">
-            <span>Post-run coffee</span>
-          </article>
-          <article class="photo-card photo-three">
-            <span>Race day energy</span>
-          </article>
-          <article class="photo-card photo-four wide">
-            <span>Carolina routes</span>
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="section testimonials"
-        aria-labelledby="testimonials-title"
-      >
-        <div class="section-heading">
-          <p class="eyebrow">Member energy</p>
-          <h2 id="testimonials-title">
-            Social proof for the first-time runner.
-          </h2>
-        </div>
-        <div class="quote-grid">
-          <figure>
-            <blockquote>
-              “I came for a run and found a whole community.”
-            </blockquote>
-            <figcaption>Future CRC member quote</figcaption>
-          </figure>
-          <figure>
-            <blockquote>
-              “No pressure, no ego — just good people and good runs.”
-            </blockquote>
-            <figcaption>Future CRC member quote</figcaption>
-          </figure>
-          <figure>
-            <blockquote>
-              “Everyone made my first group run feel comfortable.”
-            </blockquote>
-            <figcaption>Future CRC member quote</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section faq" id="faq" aria-labelledby="faq-title">
-        <div class="section-heading centered">
-          <p class="eyebrow">FAQ</p>
-          <h2 id="faq-title">Questions before you lace up?</h2>
-        </div>
-        <div class="faq-list">
-          <details open>
-            <summary>Do I need to be fast? / Trebuie să fiu rapid?</summary>
-            <p>
-              No. Carolina Running Club is open to all paces. We care more about
-              showing up than running a specific speed.
-            </p>
-            <p class="ro-copy">
-              Nu. Toate ritmurile sunt binevenite. Cel mai important este să
-              apari și să alergi în ritmul tău.
-            </p>
-          </details>
-          <details>
-            <summary>Is it free? / Este gratuit?</summary>
-            <p>
-              Yes. Regular community runs are free unless a special event says
-              otherwise.
-            </p>
-            <p class="ro-copy">Da. Alergările obișnuite sunt gratuite.</p>
-          </details>
-          <details>
-            <summary>Do I need to register? / Trebuie să mă înscriu?</summary>
-            <p>
-              For most runs, just show up. Main details are posted on Instagram,
-              and the WhatsApp group is private through Instagram DM or after a
-              run.
-            </p>
-            <p class="ro-copy">
-              Pentru alergările obișnuite, poți veni direct. Detaliile sunt pe
-              Instagram, iar grupul de WhatsApp se primește prin DM sau după o
-              alergare.
-            </p>
-          </details>
-          <details>
-            <summary>What distance do you run? / Ce distanță alergăm?</summary>
-            <p>
-              We usually run 1 or 2 loops of Șanțurile Cetății: about 3 km or 6
-              km.
-            </p>
-            <p class="ro-copy">
-              De obicei alergăm 1 sau 2 ture: aproximativ 3 km sau 6 km.
-            </p>
-          </details>
-          <details>
-            <summary>What should I bring? / Ce să aduc?</summary>
-            <p>
-              Wear comfortable shoes, bring water if you want it, and arrive a
-              few minutes early for route notes at Obelisc or Framm's.
-            </p>
-            <p class="ro-copy">
-              Încălțăminte comodă, apă dacă vrei și câteva minute în plus pentru
-              explicațiile traseului.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section
-        class="section archive-teaser"
-        id="archive"
-        aria-labelledby="archive-title"
-      >
-        <div class="archive-panel">
-          <div>
-            <p class="eyebrow">Run archive / Arhivă</p>
-            <h2 id="archive-title">Past-run stories are coming next.</h2>
-            <p>
-              We prepared the first archive page structure so future special
-              runs can live like event stories with date, route, photos, and
-              useful details.
-            </p>
-            <p class="ro-copy">
-              Am pregătit structura pentru arhivă, dar o completăm mai târziu cu
-              alergări speciale, poze și povești.
-            </p>
-          </div>
-          <a class="button button-secondary" href="archive.html"
-            >Preview archive</a
-          >
-        </div>
-      </section>
-
-      <section class="section join" id="join" aria-labelledby="join-title">
-        <div class="join-panel">
-          <div>
-            <p class="eyebrow">Ready?</p>
-            <h2 id="join-title">Join the next run.</h2>
-            <p>
-              Follow Carolina Running Club on Instagram for the latest posts, DM
-              us there for the private WhatsApp group, or leave your email so we
-              can build a simple update list before upgrading to a full mailing
-              list.
-            </p>
-            <p class="ro-copy">
-              Urmărește-ne pe Instagram pentru noutăți, scrie-ne DM pentru
-              grupul privat de WhatsApp sau lasă emailul pentru update-uri.
-            </p>
-          </div>
-          <form
-            class="signup-form"
-            id="rsvp"
-            name="run-rsvp"
-            method="post"
-            data-netlify="true"
-            netlify-honeypot="bot-field"
-          >
-            <input type="hidden" name="form-name" value="run-rsvp" />
-            <p class="hidden-field">
-              <label>Do not fill this out: <input name="bot-field" /></label>
-            </p>
-            <label>
-              <span>Name</span>
-              <input
-                type="text"
-                name="name"
-                placeholder="Your name"
-                autocomplete="name"
-                required
-              />
-            </label>
-            <label>
-              <span>Next run RSVP / Confirmare prezență</span>
-              <select name="rsvp" required>
-                <option value="yes">Yes, count me in</option>
-                <option value="maybe">Maybe — send me updates</option>
-                <option value="updates">Updates only</option>
-              </select>
-            </label>
-            <label>
-              <span>Email</span>
-              <input
-                type="email"
-                name="email"
-                placeholder="you@example.com"
-                autocomplete="email"
-                required
-              />
-            </label>
-            <label>
-              <span>Preferred distance / Distanță preferată</span>
-              <select name="distance">
-                <option>3 km / 1 loop</option>
-                <option>6 km / 2 loops</option>
-                <option>Both options</option>
-                <option>Just getting started</option>
-              </select>
-            </label>
-            <button class="button button-primary" type="submit">
-              Send RSVP
-            </button>
-            <a
-              class="instagram-link"
-              href="https://www.instagram.com/carolina.running.club/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              @carolina.running.club
-            </a>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <a class="sticky-next-run" href="#upcoming" data-sticky-next>
-      <span>Next run</span>
-      <strong data-sticky-next-label>Sat 09:00 · Obelisc</strong>
-    </a>
-
-    <footer class="footer">
-      <div>
-        <a class="brand" href="#top" aria-label="Carolina Running Club home">
-          <span class="brand-mark">crc</span>
-          <span class="brand-text">Carolina Running Club · Alba Iulia</span>
-        </a>
-        <p>Run Alba Iulia. Stay for the community.</p>
-      </div>
-      <div class="footer-links">
-        <a href="#next-run">Next run</a>
-        <a href="#faq">FAQ</a>
-        <a
-          href="https://www.instagram.com/carolina.running.club/"
-          target="_blank"
-          rel="noreferrer"
-          >Instagram</a
-        >
-      </div>
-    </footer>
-
-    <script src="script.js?v=dynamic-runs-2026-06-03"></script>
-  </body>
-</html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carolina Running Club | Alergăm împreună în Alba Iulia</title>
+<meta name="description" content="Club de alergare din Alba Iulia. Alergăm gratuit, în orice ritm, prin șanțurile Cetății Alba Carolina. Vezi când și unde e următoarea alergare.">
+<meta name="theme-color" content="#130d0d">
+<meta property="og:title" content="Carolina Running Club | Alergăm împreună în Alba Iulia">
+<meta property="og:description" content="Club de alergare din Alba Iulia. Alergăm gratuit, în orice ritm, prin șanțurile Cetății Alba Carolina. Vezi când și unde e următoarea alergare.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:image" content="./assets/social-preview.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=2027-01">
+</head>
+<body class="has-bar" data-title-en="Carolina Running Club | Running together in Alba Iulia">
+<a class="skip" href="#main" data-i="skip">Sari la conținut</a>
+<header class="head"><div class="wrap">
+<a class="mark" href="#top" aria-label="Carolina Running Club"><b>carolina</b><span>RUNNING CLUB</span></a>
+<nav class="nav" id="nav" aria-label="Carolina Running Club">
+<a href="#program" data-i="nav1">Următoarea alergare</a>
+<a href="#traseu" data-i="nav2">Traseu</a>
+<a href="#prima-data" data-i="nav3">Prima dată</a>
+<a href="#oameni" data-i="nav4">Oameni</a>
+<a href="#intrebari" data-i="nav5">Întrebări</a>
+</nav>
+<div class="lang" role="group" aria-label="Limbă / Language"><button type="button" data-lang="ro" aria-pressed="true" aria-label="Română">RO</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+<button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="sr" data-i="menu">Meniu</span><i></i><i></i></button>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><picture><source media="(max-width:640px)" srcset="assets/img/echipa-mobil-900.webp"><img src="assets/img/echipa-1600.webp" srcset="assets/img/echipa-900.webp 900w, assets/img/echipa-1600.webp 1600w, assets/img/echipa-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="" fetchpriority="high"></picture>
+<div class="wrap"><h1 data-i="h1">Aleargă cu noi în Alba Iulia</h1>
+<p class="hero-next"><strong><span data-long>Sâmbătă</span>, <span data-time>10:00</span></strong>, <span data-place>Obelisc</span>. <span data-i="cost">Gratuit, în orice ritm</span>.</p>
+<div class="hero-act"><a class="btn" href="#vin" data-i="cta">Vin la următoarea alergare</a><a class="btn btn-line" href="#traseu" data-i="see">Vezi traseul</a></div></div>
+</section>
+<section class="next section" id="program"><div class="wrap"><div class="next-grid">
+<div><h2 class="when"><span data-day>Sâmbătă</span> <span data-time>10:00</span></h2>
+<p class="count"><span data-date></span>. <span data-count></span></p>
+<dl class="facts">
+<div><dt data-i="factWhere">Unde</dt><dd><span data-place>Obelisc</span><small data-confirm><span data-confirm-text>Locul exact îl confirmăm pe </span><a href="https://www.instagram.com/carolina.running.club/" target="_blank" rel="noopener">Instagram</a>.</small></dd></div>
+<div><dt data-i="factDist">Distanță</dt><dd data-i="dist">O tură sau două, cam 3 sau 6 km</dd></div>
+<div><dt data-i="factWeather">Vremea atunci</dt><dd data-weather aria-live="polite">…</dd></div>
+</dl>
+<div class="links"><a data-map href="https://www.google.com/maps/search/?api=1&amp;query=46.0669391,23.575582" target="_blank" rel="noopener" data-i="map">Deschide harta</a><a data-gcal href="https://www.instagram.com/carolina.running.club/" target="_blank" rel="noopener" data-i="gcal">Pune în Google Calendar</a><a data-ics href="https://www.instagram.com/carolina.running.club/" download="carolina-running-club.ics" data-i="ics">Descarcă pentru Apple Calendar</a></div></div>
+<div class="form" id="vin"><form name="run-rsvp" method="post" data-netlify="true" netlify-honeypot="bot-field" data-form>
+<h2 data-i="formH">Vii și tu?</h2><p data-i="formP">Nu e obligatoriu, poți veni direct. Ne ajută să știm pe câți așteptăm.</p>
+<input type="hidden" name="form-name" value="run-rsvp"><input type="hidden" name="run" data-run-date>
+<p class="trap" aria-hidden="true"><label>Nu completa <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div class="field"><label for="name" data-i="name">Nume</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><p class="err" id="name-err" hidden></p></div>
+<div class="field"><label for="email" data-i="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><p class="err" id="email-err" hidden></p></div>
+<fieldset><legend data-i="howmany">Cât alergi?</legend><div class="seg"><label><input type="radio" name="distance" value="1 tură"><span data-i="one">O tură</span></label><label><input type="radio" name="distance" value="2 ture"><span data-i="two">Două ture</span></label><label><input type="radio" name="distance" value="văd acolo" checked><span data-i="unsure">Văd acolo</span></label></div></fieldset>
+<button class="btn" type="submit" data-i="send">Vin și eu</button>
+<p class="err" data-fail role="alert" hidden></p>
+<p class="fine" data-i="privacy">Folosim emailul doar pentru noutăți despre alergări.</p></form>
+<div class="done" data-done tabindex="-1" hidden><h2 data-i="doneH">Ne vedem acolo!</h2><p data-i="doneP">Te-am notat. Aruncă un ochi pe Instagram în ziua alergării, în caz că se schimbă locul.</p></div></div>
+</div>
+<div class="season"><div><h2 style="font-size:clamp(1.7rem,2.8vw,2.4rem)" data-i="seasonH">Când alergăm</h2><fieldset style="margin:0"><legend class="sr" data-i="season">Sezon</legend><div class="seg"><label><input type="radio" name="season" value="winter" checked><span data-i="winter">Iarna</span></label><label><input type="radio" name="season" value="summer"><span data-i="summer">Vara</span></label></div></fieldset></div>
+<ul class="season-list" data-season-list aria-live="polite"><li><b>10:00</b><span>Sâmbătă, de la Obelisc</span></li></ul></div>
+</div></section>
+<section class="section" id="traseu"><div class="wrap route-grid" data-route>
+<div class="route-copy"><h2 data-i="routeH">O tură urmează steaua cetății</h2>
+<p class="lede" data-i="routeP">Alergăm prin șanțurile Cetății Alba Carolina, printre ziduri și raveline. Mută alergătorul ca să vezi pe unde treci.</p>
+<div class="laps"><fieldset style="margin:0;width:100%"><legend class="sr" data-i="laps">Numărul de ture</legend><div class="seg"><label><input type="radio" name="laps" value="1" checked><span data-i="lap1">O tură</span></label><label><input type="radio" name="laps" value="2"><span data-i="lap2">Două ture</span></label></div></fieldset></div>
+<label class="slide"><span><span data-i="scrub">Unde ești</span><output id="scrub-out"></output></span><input type="range" id="scrub" min="0" max="1000" value="1000"></label>
+<label class="slide" style="margin-top:14px"><span><span data-i="pace">Ritmul tău</span><output id="pace-out"></output></span><input type="range" id="pace" min="300" max="660" step="15" value="420"></label>
+<p class="total" data-total></p>
+<div class="route-act"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=46.0684,23.5712" target="_blank" rel="noopener" data-i="openRoute">Deschide în Google Maps</a></div>
+<p class="credit"><span data-i="credit">Traseu desenat după harta reală, orientativ. Date de hartă ©</span> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p></div>
+<svg class="map" viewBox="20 -40 925 1180" role="img" aria-label="Cetatea Alba Carolina, Obelisc, Framm's Coffee"><path class="walls" d="M429 57L535 134L543 124L529 112L523 105L514 89L395 2L343 140L342 174L338 188L349 192L396 65L404 57L413 54L421 54L429 57M346 196L334 192L323 192L313 187L305 180L307 178L332 186L337 171L315 163L231 158L242 233L245 236L248 235L253 233L258 232L266 239L270 249L271 260L276 270L318 252L323 250L328 245L346 196M635 -18L681 79L676 80L691 115L675 117L659 86L635 31L628 25L620 22L612 23L531 78L514 63L635 -18M657 145L655 121L618 44L557 86L556 89L558 92L564 96L568 98L566 108L560 119L548 127L540 137L576 168L584 170L587 170L640 164L638 151L634 135L634 125L639 125L642 146L657 145M644 164L762 150L775 151L782 154L790 161L794 168L795 181L785 269L804 281L821 124L663 143L664 150L643 152L644 164M164 467L173 464L178 482L190 478L147 358L146 346L148 335L156 326L271 273L267 264L249 272L246 265L114 323L143 408L146 414L164 467M270 783L280 787L320 802L339 842L342 846L332 852L320 854L308 862L302 870L306 876L309 879L309 882L307 885L233 893L237 818L239 817L243 819L247 822L252 825L262 813L265 806L266 791L270 783M526 919L603 968L652 866L577 860L521 910L526 919M779 880L794 885L794 912L740 906L739 910L740 918L699 1005L697 1014L702 1026L685 1079L683 1096L677 1119L671 1119L623 1087L624 1069L635 1051L629 1042L605 1027L566 995L489 1002L468 1015L438 1021L415 1033L404 1030L361 926L351 906L344 904L341 870L335 858L345 853L372 906L410 976L419 981L423 981L433 982L441 980L499 928L501 930L508 924L521 910M797 740L819 740L832 733L885 681L855 606L834 594M754 780L754 780L756 721L756 717L753 714L750 714L743 726L721 717L756 570L782 571L780 583L784 587L787 587L791 585L808 552L836 497L783 415L777 411L771 413L768 416L767 430L758 434L739 428L737 404L706 294L734 284L739 293L743 296L750 295L753 293L766 179L640 193L637 198L638 204L641 207L650 213L644 228L632 243L614 234L570 224L508 210L503 202L501 185L502 178L505 173L514 172L519 170L521 166L520 160L517 156L420 84L378 192L376 201L380 208L384 210L389 210L396 205L404 212L410 225L409 235L409 242L400 246L330 320L327 329L312 325L299 315L300 308L295 300L291 296L285 297L178 349L217 465L223 468L234 469L237 461L246 462L260 468L267 477L265 485L263 547L258 602L233 603L230 593L225 589L219 589L213 592L160 711L284 757L291 754L294 749L292 745L289 739L300 731L316 727L319 733L398 796L406 800L405 816L402 827L394 834L383 828L378 829L373 838L400 892L429 950L514 875L517 867L514 861L508 858L501 858L498 856L494 845L496 833L501 824L510 824L555 809L604 791L612 785L624 794L630 804L634 813L627 823L625 827L628 833L634 835L747 841L750 784L754 780M164 628L149 663L127 713L127 726L137 734L151 739L262 780L259 791L241 785L239 791L213 787L87 741L140 628L145 631L158 631L159 628L164 628M356 715L201 707L194 704L191 698L191 691L228 616L261 612M273 618L234 628L205 696L349 703M720 90L907 33L899 133M890 112L889 126L878 132L881 263L914 277M858 498L842 447L842 441L843 435L847 429L865 415L866 407L863 402L855 396L853 390L853 383L879 341L898 294L857 277M683 749L678 765L665 768L664 771L664 775L734 801M149 490L160 487L172 484L169 472L145 480L142 480M194 563L190 560L181 554L157 534L148 534L129 533L114 543L104 549M207 538L207 531L193 488L191 483L178 487L169 495L161 498L151 497L149 490L147 486L146 482L144 480L142 480L70 525L86 536L89 539L92 541L104 549L112 556L140 575L142 575L144 572L146 566L148 559L160 560L167 563L173 566L178 574L182 576L187 579L194 563L207 538M267 418L296 430L302 432M242 233L239 237L251 264L264 258L253 233M556 89L554 88L550 90L535 110L545 120L564 96M643 993L657 1000L662 988L666 990L670 991L674 992L648 1049L600 1013M798 421L846 493L848 496L847 500L776 644L773 659L760 872L753 872L729 871L675 868M177 580L175 578L168 596L161 594L145 614L141 624L152 624L156 623L164 612L177 580M581 809L596 832L619 834L601 801L581 809M819 622L834 594L875 520L880 519M734 801L732 812L650 780M318 284L342 299L326 314L297 294L318 284M596 126L608 155L606 166L586 169L576 165L565 155L572 144L596 126M596 222L616 228L629 195L609 198L596 222M792 302L843 335L810 388L801 394L778 355L776 347L782 301L792 302M371 213L393 244L381 257L363 230L371 213M306 876L330 861L330 862L335 872L336 874L316 885L307 885M516 710L624 733M521 830L525 865L540 852L537 824L521 830M184 583L173 606L164 628M219 584L254 581L255 561L228 566L219 584M140 575L142 577L164 588L169 576L146 566M529 166L544 177L544 208L522 202L529 166M373 789L357 812L367 830L388 802L373 789M247 822L256 797L245 794L237 812L237 818M296 762L313 768L331 754L314 742L296 762M752 304L750 323L725 335L721 316L752 304M738 389L745 411L775 405L764 388L738 389M184 583L180 581L177 580M335 674L355 678L356 671"/><path class="moat" d="M772 646L768 662L767 673L760 781L758 786L755 791L752 840L753 843L754 846L752 850L749 851L747 850L743 848L624 840L607 839L599 848L596 850L589 858L585 849L568 855L549 873L544 875L541 875L540 875L531 874L528 874L522 878L502 895L497 909L478 925L474 929L443 959L439 963L431 966L425 966L422 966L416 961L412 956L386 902L384 898L382 894L364 856L358 845L340 809L336 801L330 793L321 788L315 785L269 769L235 757L148 726L146 725L142 720L140 714L142 709L158 673L160 668L170 648L182 621L186 612L197 589L214 549L214 536L214 525L200 479L195 468L162 361L162 352L166 346L175 338L181 336L188 335L202 334L215 328L244 315L259 308L264 304L268 298L286 289L327 271L338 263L344 255L344 255L363 201L364 199L371 196L374 193L387 158L409 99L409 92L409 82L411 78L415 76L420 76L425 79L429 86L431 91L520 156L522 159L524 162L524 167L518 204L519 206L615 232L618 231L620 228L627 206L630 198L634 194L642 191L751 178L756 176L762 171L766 170L770 170L773 173L774 177L774 181L766 190L760 256L765 272L762 299L757 353L757 355L757 361L759 367L785 407L843 494L843 497L842 500L778 630L772 646"/><path class="run" d="M772 646L768 662L767 673L760 781L758 786L755 791L752 840L753 843L754 846L752 850L749 851L747 850L743 848L624 840L607 839L599 848L596 850L589 858L585 849L568 855L549 873L544 875L541 875L540 875L531 874L528 874L522 878L502 895L497 909L478 925L474 929L443 959L439 963L431 966L425 966L422 966L416 961L412 956L386 902L384 898L382 894L364 856L358 845L340 809L336 801L330 793L321 788L315 785L269 769L235 757L148 726L146 725L142 720L140 714L142 709L158 673L160 668L170 648L182 621L186 612L197 589L214 549L214 536L214 525L200 479L195 468L162 361L162 352L166 346L175 338L181 336L188 335L202 334L215 328L244 315L259 308L264 304L268 298L286 289L327 271L338 263L344 255L344 255L363 201L364 199L371 196L374 193L387 158L409 99L409 92L409 82L411 78L415 76L420 76L425 79L429 86L431 91L520 156L522 159L524 162L524 167L518 204L519 206L615 232L618 231L620 228L627 206L630 198L634 194L642 191L751 178L756 176L762 171L766 170L770 170L773 173L774 177L774 181L766 190L760 256L765 272L762 299L757 353L757 355L757 361L759 367L785 407L843 494L843 497L842 500L778 630L772 646"/><path class="run lap2" d="M772 646L768 662L767 673L760 781L758 786L755 791L752 840L753 843L754 846L752 850L749 851L747 850L743 848L624 840L607 839L599 848L596 850L589 858L585 849L568 855L549 873L544 875L541 875L540 875L531 874L528 874L522 878L502 895L497 909L478 925L474 929L443 959L439 963L431 966L425 966L422 966L416 961L412 956L386 902L384 898L382 894L364 856L358 845L340 809L336 801L330 793L321 788L315 785L269 769L235 757L148 726L146 725L142 720L140 714L142 709L158 673L160 668L170 648L182 621L186 612L197 589L214 549L214 536L214 525L200 479L195 468L162 361L162 352L166 346L175 338L181 336L188 335L202 334L215 328L244 315L259 308L264 304L268 298L286 289L327 271L338 263L344 255L344 255L363 201L364 199L371 196L374 193L387 158L409 99L409 92L409 82L411 78L415 76L420 76L425 79L429 86L431 91L520 156L522 159L524 162L524 167L518 204L519 206L615 232L618 231L620 228L627 206L630 198L634 194L642 191L751 178L756 176L762 171L766 170L770 170L773 173L774 177L774 181L766 190L760 256L765 272L762 299L757 353L757 355L757 361L759 367L785 407L843 494L843 497L842 500L778 630L772 646"/>
+<circle class="pin" cx="818" cy="662" r="9"/><text x="836" y="670">Obelisc</text><circle class="pin" cx="416" cy="296" r="9"/><text x="436" y="305">Framm's</text><circle class="dot" r="17" cx="770" cy="660"/></svg>
+</div></section>
+<section class="section on-white" id="prima-data"><div class="wrap first-grid">
+<img src="assets/img/incalzire-1200.webp" srcset="assets/img/incalzire-600.webp 600w, assets/img/incalzire-1200.webp 1200w" sizes="(max-width:900px) 100vw, 48vw" width="1200" height="1800" loading="lazy" alt="Încălzire înainte de alergare" data-alt="p2">
+<div><h2 data-i="firstH">Prima ta alergare arată așa</h2><ol class="steps"><li><h3 data-i="s1">Ajungi</h3><p data-i="s1p">Vino cu câteva minute mai devreme. Ne saluți și pornim de acolo.</p></li><li><h3 data-i="s2">Ne încălzim</h3><p data-i="s2p">Toți odată, înainte de start. Nu se uită nimeni cum îți iese.</p></li><li><h3 data-i="s3">Alergăm</h3><p data-i="s3p">O tură sau două, în ritmul tău. La final ne regrupăm și ne așteptăm unii pe alții.</p></li><li><h3 data-i="s4">Mai stăm</h3><p data-i="s4p">La cafea, la poze și la povești. De obicei la Framm's.</p></li></ol></div>
+</div></section>
+<section class="section" id="oameni"><div class="wrap">
+<blockquote style="margin:0"><p class="quote" data-i="quote">„Am început câțiva, în zăpadă. Am terminat anul o comunitate întreagă.”</p></blockquote>
+<p class="quote-by"><span data-i="quoteBy">Din postarea noastră de pe 31 decembrie 2026,</span> <a href="https://www.instagram.com/carolina.running.club/p/DhnOIsZALnH/" target="_blank" rel="noopener">Instagram</a></p>
+<div class="photos"><button type="button" class="a" data-full="assets/img/grup-2400.webp"><img src="assets/img/grup-800.webp" srcset="assets/img/grup-800.webp 800w, assets/img/grup-2400.webp 2400w" sizes="(max-width:560px) 100vw, 66vw" width="2400" height="1600" loading="lazy" alt="Tot grupul, la start" data-alt="p1"></button><button type="button" class="b" data-full="assets/img/stretching-1200.webp"><img src="assets/img/stretching-600.webp" srcset="assets/img/stretching-600.webp 600w, assets/img/stretching-1200.webp 1200w" sizes="(max-width:560px) 100vw, 66vw" width="1200" height="1800" loading="lazy" alt="Stretching înainte de alergare" data-alt="p3"></button><button type="button" class="c" data-full="assets/img/dupa-1200.webp"><img src="assets/img/dupa-600.webp" srcset="assets/img/dupa-600.webp 600w, assets/img/dupa-1200.webp 1200w" sizes="(max-width:560px) 100vw, 66vw" width="1200" height="1800" loading="lazy" alt="La terasă, după alergare" data-alt="p5"></button><button type="button" class="d" data-full="assets/img/voluntari-1600.webp"><img src="assets/img/voluntari-800.webp" srcset="assets/img/voluntari-800.webp 800w, assets/img/voluntari-1600.webp 1600w" sizes="(max-width:560px) 100vw, 66vw" width="1600" height="1067" loading="lazy" alt="Echipa Carolina" data-alt="p4"></button></div>
+<div class="log"><div><h2 data-i="logH">Ultimele alergări</h2><p data-i="logP">Am închis 2026 cu alergarea numărul 89. Startul se mai mută prin oraș, așa că verifică Instagram înainte să pleci de acasă.</p></div><ul><li><a href="https://www.instagram.com/carolina.running.club/p/DhCymY2tbJx/" target="_blank" rel="noopener"><time datetime="2026-12-19" data-log-date>19 decembrie</time><b data-i="l1">Secret Santa Run, alergarea 89</b><span>Piața Cetății</span></a></li><li><a href="https://www.instagram.com/carolina.running.club/p/Dguh4MUtS3f/" target="_blank" rel="noopener"><time datetime="2026-12-12" data-log-date>12 decembrie</time><b data-i="l2">Alergare și cafea la Tucano</b><span>Carolina Mall</span></a></li><li><a href="https://www.instagram.com/carolina.running.club/p/DgfLYhjtnKK/" target="_blank" rel="noopener"><time datetime="2026-12-05" data-log-date>5 decembrie</time><b data-i="l3">Alergare cu copiii</b><span>Stadion Cetate</span></a></li></ul></div>
+</div></section>
+<section class="section on-white" id="intrebari"><div class="wrap faq-grid"><h2 data-i="faqH">Bine de știut</h2><div class="faq"><details open><summary><span data-i="q1">Trebuie să fiu rapid?</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p data-i="a1">Nu. Alergi, faci jogging sau alternezi cu mers. Important e să vii.</p></details><details><summary><span data-i="q2">Cât costă?</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p data-i="a2">Nimic. Alergările obișnuite sunt gratuite. Dacă un eveniment special are taxă, spunem din timp.</p></details><details><summary><span data-i="q3">Trebuie să mă înscriu?</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p data-i="a3">Nu, poți veni direct. Pentru grupul de WhatsApp scrie-ne pe Instagram sau întreabă-ne după o alergare.</p></details><details><summary><span data-i="q4">Ce aduc cu mine?</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p data-i="a4">Încălțăminte comodă, haine potrivite cu vremea și apă, dacă vrei.</p></details><details><summary><span data-i="q5">Pot să vin singur sau singură?</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p data-i="a5">Da. Vino cu câteva minute mai devreme și spune-ne că e prima ta alergare.</p></details></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<h2 data-i="endH">Vino o dată. O să vezi.</h2>
+<div class="hero-act"><a class="btn btn-light" href="#vin" data-i="cta">Vin la următoarea alergare</a><a class="btn btn-line" href="https://www.instagram.com/carolina.running.club/" target="_blank" rel="noopener" data-i="insta">Urmărește-ne pe Instagram</a></div>
+<p class="foot-word" aria-hidden="true">carolina</p>
+<div class="foot-row"><span data-i="place">Alba Iulia, România</span><a href="archive.html" data-i="archive">Alergările trecute</a><a href="https://www.instagram.com/carolina.running.club/" target="_blank" rel="noopener">@carolina.running.club</a></div>
+</div></footer>
+<script src="script.js?v=2027-01" defer></script>
+<div class="bar"><p><span data-short></span><br><span data-place></span></p><a class="btn" href="#vin" data-i="send">Vin și eu</a></div>
+<dialog aria-label="Foto"><img src="data:," alt=""><div class="box-act"><button class="btn btn-line" type="button" data-prev data-i="prev">Înapoi</button><button class="btn btn-line" type="button" data-next data-i="nxt">Înainte</button><button class="btn btn-light" type="button" data-close data-i="close">Închide</button></div></dialog>
+</body></html>
