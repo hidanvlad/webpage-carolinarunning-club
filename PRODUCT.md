@@ -26,6 +26,7 @@ Carolina Running Club is a free, all-paces social running club in Alba Iulia, Ro
 - Route: 1 or 2 laps of Șanțurile Cetății, about 3 km or 6 km.
 - Static site on Netlify, no build step; RSVP uses Netlify Forms (`run-rsvp`).
 - Romanian by default, with an English switch.
+- RSVP emails are used only for news about runs (confirmed by owner 2027-01-02); the form says so.
 
 ## Brand Commitments
 - Name: Carolina Running Club. Logo: lowercase "carolina" in a soft retro serif over "RUNNING CLUB" in spaced sans, white on black fading to deep red.
@@ -35,6 +36,7 @@ Carolina Running Club is a free, all-paces social running club in Alba Iulia, Ro
 - 13 real club photos, March 2026, in `assets/photos/`.
 - From Instagram, read 2026-12-31: 2,001 followers; the 19 December 2026 Secret Santa Run was the club's 89th run; Wellness Sunday events (pilates, mobility) with local partners; December runs met at Stadion Cetate, Carolina Mall and Piața Cetății.
 - No real member testimonials and no club Strava statistics. Do not fabricate either.
+- The homepage shows 89 runs and 2,001 followers as fixed text in `index.html`; refresh them from time to time.
 
 ## Product Principles
 1. When, where and "can I come?" are answered before anything else.

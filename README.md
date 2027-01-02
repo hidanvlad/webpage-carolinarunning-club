@@ -84,7 +84,7 @@ This project is ready for Netlify as a static site.
 6. Use the repo root as the publish directory. The included `netlify.toml` sets `publish = "."`.
 7. Deploy the site.
 8. Open the deployed Netlify URL and test the homepage links.
-9. Submit the `run-updates` form once.
+9. Submit the `run-rsvp` form once.
 10. In Netlify, open **Forms** and confirm the submission appears.
 11. Add the Netlify URL to the Instagram bio.
 12. When ready, connect the custom domain, for example `carolinarunningclub.ro`.
